@@ -1,0 +1,231 @@
+
+h1
+{
+    color: blue;
+    text-align: center;
+    font-size: 200px;
+}
+.bon{
+    font-family: 'Great Vibes',cursive;  
+}
+.conteneur{ 
+    background-color: blue;
+    text-align:center;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: -10px 0px 10px -5px white;
+    text-align: center;
+    font-size: x-large;
+}
+.moi{
+    border-radius: 50%;
+    height: 850px;
+    width: 750px;
+}
+strong{
+    font-style: italic;
+ }
+.nav-button{
+    display: block;
+    padding: 20px 30px;
+    border-radius: 50px;
+    background-color: yellow;
+    text-decoration: none;
+    font-size: 90px;
+    flex-wrap: wrap;
+    margin: 70px;
+}
+.nav-button:hover{
+    background-color:green;
+}
+nav ul{
+    list-style: none;
+    margin-bottom: 5px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}  
+.footer{
+    font-size: 16px;
+    color:black;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    margin-top: auto;
+} 
+.retour a{
+    display: block;
+    background-color: green;
+    font-size: 65px;
+    border-radius: 10px;  
+    position: relative;
+    left: 50%;
+    text-decoration: none;
+    bottom: 0;
+    padding: 30px;
+    transform: translateX(-50%);
+    width: 220px;
+} 
+.retour a:hover{
+    background-color:yellow;
+}
+.navigation{
+    background-color: white;
+    text-align:center;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px darkblue;
+    color: black;
+    align-items: center;
+    line-height: 35px;
+    font-size: x-small;
+  }
+.titre{
+    background-color: navy;
+    color: green;
+    border-radius:10px ;
+    text-align: center;
+    font-size: 60px;
+    display:block;
+    position: relative;
+    left: 50%;
+    padding: 30px;
+    transform: translateX(-50%);
+}
+h5{
+    font-size: 18px;
+    text-align: center;
+    line-height: 35px;
+    color: white;
+}
+ h6{
+    font-size: 18px;
+    text-align: center;
+    line-height: 35px;
+    color:white;
+  }
+.oki{
+    font-size: 30px;
+
+}  
+.pour{
+    background-color:black;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+main{
+    flex-grow: 1;
+}
+.pi{
+    text-align: center;
+    font-size: 33px;
+    line-height: 35px;
+}
+h2{
+    font-size: x-large;
+    color: blue;
+    font-style: italic;
+}
+h4{
+    color: black;
+    font-size: x-large;
+    text-align: center;
+    align-items: center;
+    display: block;
+}
+ul{
+    color: black;
+    font-size: 16px;
+    text-align: center; 
+}
+.photos{
+    text-align: center;
+    left: 50%;
+     height:auto;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+     display: block;
+     margin: 0 auto 5px;
+}
+input,textarea{
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid#ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+input[type="text"],input[type="email"],textarea{
+    font-size: 4vw;
+    padding: 1vw;
+}
+input[type="submit"]{
+    background-color: #4CAF50;
+    color: blue;
+    border: none;
+    cursor: pointer; 
+    padding:  30px 50px ;  
+    border-radius: 10px;  
+    font-size: 35px;  
+}
+input[type="submit"]:hover{
+    background-color:green;
+}
+p{
+    text-align: center;
+    font-size: 16px;
+    line-height: 35px;
+    color: white;
+    letter-spacing: 0.05em;
+    word-spacing: 0.05em;
+    text-align: justify;
+    text-indent: 2em;
+}
+.paf{
+    text-align: center;
+    font-size: 16px;
+    line-height: 35px;
+    color: black;
+    letter-spacing: 0.05em;
+    word-spacing: 0.05em;
+    text-align: justify;
+    text-indent: 2em;
+}
+.truth{
+    font-size: 16px;
+    color: white;
+    line-height: 35px;
+    letter-spacing: 0.05em;
+    word-spacing: 0.05em;
+    text-align: justify;
+    text-indent: 2em;
+}
+.mi{
+    font-size: 40px;
+}
+.ok{
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    line-height: 35px;
+    letter-spacing: 0.05em;
+    word-spacing: 0.05em;
+    text-align: justify;
+    text-indent: 2em;
+}
+#apropos{
+    background-image: url("1752727061464.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.most{
+    letter-spacing: 0.05em;
+    word-spacing: 0.05em;
+    text-align: justify;
+    text-indent: 2em;
+}
